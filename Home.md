@@ -4,4 +4,4 @@ There won't be much here initially as the documentation of oik-clone is actually
 
 Once a fairly stable version of the code is around then we'll put the information here as well.
 
-It's early days yet. For more information see [oik-clone](oik-plugins.com/oik-plugins/oik-clone)
+It's early days yet. For more information see [oik-clone](http://oik-plugins.com/oik-plugins/oik-clone)
