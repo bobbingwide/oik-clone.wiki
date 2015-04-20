@@ -9,11 +9,12 @@ Once a fairly stable version of the code is around then we may put the informati
 ## Roadmap
 
 * Version 0.6 includes support for cloning attachments.
-* Version 0.7, currently being developed, includes support for cloning hierarchical taxonomies
-* Version 0.8 will support mapping of post IDs within content
+* Version 0.7 includes support for cloning hierarchical taxonomies
+* Version 0.8 includes support for mapping of post IDs within content
+* Version 0.9 includes improved support for mapping of post IDs within content
 * Once this has been developed then it will be Beta tested on the sites listed below.
-* Then, after a bit of Yak Shaving I expect, v0.8 will become version 1.0
-* After that we'll attempt integration with the REST API
+* Then, after a bit of Yak Shaving I expect, v0.9 will become version 1.0-beta.mmdd
+* Some time after that we'll attempt integration with the REST API
 
 ## For more information see:
 
