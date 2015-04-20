@@ -1,6 +1,6 @@
 Welcome to the oik-clone wiki!
 
-It's early days yet, with v0.6 now being Alpha tested on oik-plugins.co.uk.
+It's early days yet, with v0.9 now being Beta tested on oik-plugins sites
 
 There won't be much here initially. The documentation of oik-clone is actually going to start from the WordPress site on which the code is being built; a local installation called qw/oikcom
 
@@ -20,8 +20,5 @@ Once a fairly stable version of the code is around then we may put the informati
 
 * [oik-clone UK version](http://oik-plugins.co.uk/oik-plugins/oik-clone-clone-your-wordpress-content) is the second site to which cloning is performed, after local cloning to qw/wordpress 
 * [oik-clone](http://oik-plugins.com/oik-plugins/oik-clone-clone-your-wordpress-content)
-
-### Also, yet to be initialised
-
 * [oik-clone .biz](http://oik-plugins.biz/oik-plugins/oik-clone-clone-your-wordpress-content) - SiteGround 
 * [oik-clone .uk](http://oik-plugins.uk/oik-plugins/oik-clone-clone-your-wordpress-content) - WP Engine
